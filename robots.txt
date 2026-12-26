@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ja-ie-d.github.io/mohamedjaied.github.io/sitemap.xml
